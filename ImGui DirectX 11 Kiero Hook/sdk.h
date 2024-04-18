@@ -81,7 +81,7 @@ namespace vars
 	ImFont* mainFont;
 	ImVec4 Rainbow;
 	ImVec4 Red;
-	bool show_menu;
+	bool show_menu = true;
 	bool use_constant;
 	bool use_constant_enemy;
 	bool use_insta_win;
